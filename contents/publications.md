@@ -3,9 +3,7 @@ Selected Publications
 1. <strong> Geometric PDEs from convex geometry &ensp;|&ensp; 凸几何中几何偏微分方程 </strong>
 
 - <strong>Y. Hu</strong>, M. N. Ivaki: Centro-affine Poincaré inequality: Unconditional convex bodies, <strong>arXiv:</strong>(2026) [[Link]](https://arxiv.org/pdf/2607.20223)
-
-- <strong>Y. Hu</strong>, M. N. Ivaki: Weighted centro-affine Poincaré inequalities, <strong> Adv. Math. </strong> 507(2026): #111387. [[Link]](https://doi.org/10.1016/j.aim.2026.111387)
-
+  
 - <strong>Y. Hu</strong>, M. N. Ivaki: Capillary $L_p$-curvature problem, <strong>arXiv:</strong>(2026) [[Link]](https://arxiv.org/pdf/2602.21832)
 
 - <strong>Y. Hu</strong>, M. N. Ivaki: Capillary $L_p$-Christoffel-Minkowski problem, <strong>arXiv:</strong>(2025) [[Link]](https://arxiv.org/pdf/2512.15464)
@@ -13,6 +11,8 @@ Selected Publications
 - <strong>Y. Hu</strong>, M. N. Ivaki: Capillary curvature images, <strong>arXiv:</strong>(2025) [[Link]](https://arxiv.org/pdf/2505.12921)
 
 - <strong>Y. Hu</strong>, M. N. Ivaki, J. Scheuer: Capillary Christoffel-Minkowski problem, <strong>arXiv:</strong>(2025) [[Link]](https://arxiv.org/pdf/2504.09320)
+
+- <strong>Y. Hu</strong>, M. N. Ivaki: Weighted centro-affine Poincaré inequalities, <strong> Adv. Math. </strong> 507(2026): #111387. [[Link]](https://doi.org/10.1016/j.aim.2026.111387)
 
 - <strong>Y. Hu</strong>, M. N. Ivaki: Stability of the cone-volume measure with near constant density, <strong>Int. Math. Res. Not. (IMRN)</strong>(2025) [[Link]](https://doi.org/10.1093/imrn/rnaf062)
 
