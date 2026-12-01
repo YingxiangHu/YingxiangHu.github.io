@@ -4,7 +4,7 @@ Selected Publications
 
 - <strong>Y. Hu</strong>, M. N. Ivaki: Centro-affine Poincaré inequality: Unconditional convex bodies, <strong>arXiv:</strong>(2026) [[Link]](https://arxiv.org/pdf/2607.20223)
 
-- <strong>Y. Hu</strong>, M. N. Ivaki: Weighted centro-affine Poincaré inequalities, <strong> Adv. Math. </strong> 507(2026): #111387.[[Link]] (https://doi.org/10.1016/j.aim.2026.111387)
+- <strong>Y. Hu</strong>, M. N. Ivaki: Weighted centro-affine Poincaré inequalities, <strong> Adv. Math. </strong> 507(2026): #111387. [[Link]](https://doi.org/10.1016/j.aim.2026.111387)
 
 - <strong>Y. Hu</strong>, M. N. Ivaki: Capillary $L_p$-curvature problem, <strong>arXiv:</strong>(2026) [[Link]](https://arxiv.org/pdf/2602.21832)
 
